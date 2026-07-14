@@ -1,0 +1,20 @@
+# data pre processing
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+
+# notebook
+
+ipykernel
+
+# models
+
+prophet
+
+# deep learning for LSTM
+tensorflow 
+keras
